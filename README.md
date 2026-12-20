@@ -1,187 +1,138 @@
-<img width="1943" height="1093" alt="image" src="https://github.com/user-attachments/assets/cc2ff955-17c2-48c7-81c8-479a0f061850" />
+# KR Zubair Khan
+### Technical Lead | Backend Engineer | Ruby on Rails | Fintech | Distributed Systems
 
-# DevPortfolio Template
+![KR Zubair Khan](./public/images/profile.webp)
 
-A modern, minimalist portfolio template built with Astro and Tailwind CSS. Perfect for developers looking to showcase their skills, experience, and projects in a clean, professional way.
+I am a Backend Engineer with 3+ years of experience building scalable backend services and fintech applications. I specialize in Ruby on Rails, distributed systems, asynchronous processing, and database-driven applications.
 
-This was completely rebuilt from the ground up from V1. This template was built to be entirely ready to go with a quick config edit (see below) but also provides the ability to easily extend in whatever way you want.
+Currently working at **Yabx**, developing backend solutions for digital lending and microfinance platforms. My work focuses on building reliable services, improving system performance, designing asynchronous workflows, and solving complex production challenges.
 
-This template also comes with `CLAUDE.md` and `.cursor/rules` files for easy integration with your existing AI workflows.
+I am passionate about backend engineering, system design, database optimization, and building reliable distributed applications.
 
-> **📬 Connect & Share!**  
-> For questions and updates, feel free to reach out on [**X (Twitter)**](https://x.com/rfitzio).  
-> If you've built and published your personal site with this template, I'd love to see it! Send me a DM 🚀
+---
 
-## Preview
+## Connect With Me
 
-To view a live preview of the site, [click here](https://ryanfitzgerald.github.io/devportfolio/).
+- **LinkedIn:** [KR Zubair Khan](https://www.linkedin.com/in/kr-zubair-khan-742614204/)
+- **GitHub:** [krzubair](https://github.com/krzubair)
+- **Email:** [krzubairkhan9825@gmail.com](mailto:krzubairkhan9825@gmail.com)
 
-## Built With
+---
 
-- **[Astro](https://astro.build/)** - Static site generator for modern web apps
-- **[Tailwind CSS v4](https://tailwindcss.com/)** - Utility-first CSS framework
-- **[Tabler Icons](https://tabler.io/icons)** - Free and open source icons
-- **TypeScript** - For type-safe configuration
+## Technical Skills
 
-## Updating the Template
+| Category | Technologies |
+|---|---|
+| Programming Languages | Ruby, Java, JavaScript, SQL |
+| Backend Development | Ruby on Rails, REST APIs, Active Record |
+| Databases | PostgreSQL, MySQL, MongoDB |
+| Messaging & Background Processing | RabbitMQ, Sidekiq, Redis |
+| Testing & Code Quality | RSpec, RuboCop |
+| Tools & Platforms | Git, GitHub, Postman, JIRA, Docker |
+| Frontend Fundamentals | HTML, CSS, Bootstrap |
 
-### Configuration
+---
 
-The template is designed to be easily customizable through the `src/config.ts` file. This single file controls:
+## Professional Experience
 
-- **Personal Information**: Name, title, description
-- **Accent Color**: Primary color theme (changing this will change the accent color site wide)
-- **Social Links**: Email, LinkedIn, Twitter, GitHub (all optional)
-- **About Section**: Personal bio/description
-- **Skills**: List of technical skills
-- **Projects**: Project showcase with descriptions and links
-- **Experience**: Work history with bullet points
-- **Education**: Educational background and achievements
+### Yabx
+**Technical Lead** | July 2026 – Present
 
-If skills, projects, experience, or education are removed from the config, those sections will be hidden entirely.
+**Senior Software Engineer** | December 2024 – June 2026
 
-### Example structures
+**Software Engineer** | August 2023 – December 2024
 
-Here's what the config data structure looks like for each section:
+- Develop and maintain backend services for digital lending and microfinance platforms.
+- Design and implement REST APIs and loan lifecycle workflows.
+- Work with Ruby on Rails, PostgreSQL, MongoDB, RabbitMQ, Sidekiq, and Redis.
+- Improve asynchronous processing, database performance, and system reliability.
+- Troubleshoot complex production issues and improve application stability.
+- Participate in technical decisions, code reviews, and engineering improvements.
 
-#### Basic Information
-```typescript
-name: "Your Name",
-title: "Your Job Title",
-description: "Brief site description",
-accentColor: "#1d4ed8", // Hex color for theme
+### Comviva
+**Product Development Intern** | February 2023 – August 2023
+
+- Worked on software development and backend engineering fundamentals.
+- Gained practical experience with application development and debugging.
+
+---
+
+## Featured Project
+
+### Distributed Loan Processing Platform
+
+**Technologies:** Ruby on Rails, PostgreSQL, RabbitMQ, Sidekiq, Redis, Docker
+
+A backend-focused project demonstrating reliable asynchronous loan processing and distributed system design.
+
+Key engineering concepts:
+
+- Loan lifecycle management and REST API development.
+- Transactional Outbox Pattern for reliable event publishing.
+- Idempotent message consumers to prevent duplicate processing.
+- Retry mechanisms and Dead Letter Queues for failed events.
+- Concurrency-safe database operations.
+- Automated reconciliation workflows for data consistency.
+
+---
+
+## Education
+
+### National Institute of Technology, Raipur
+**Master of Computer Applications (MCA)** | 2020 – 2023
+
+CGPA: 8.2
+
+### Aligarh Muslim University
+**B.Sc. (Hons.) Computer Application** | 2017 – 2020
+
+CGPA: 7.07
+
+---
+
+## About This Portfolio
+
+This repository contains the source code for my personal developer portfolio, built using:
+
+- **[Astro](https://astro.build/)** – Static site framework.
+- **[Tailwind CSS](https://tailwindcss.com/)** – Styling and responsive layouts.
+- **TypeScript** – Type-safe configuration.
+
+The portfolio showcases my professional experience, technical skills, education, and backend engineering interests.
+
+### Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/krzubair/zubair-portfolio.git
+cd zubair-portfolio
 ```
 
-#### Social Links (all optional)
-```typescript
-social: {
-  email: "your-email@example.com",
-  linkedin: "https://linkedin.com/in/yourprofile",
-  twitter: "https://twitter.com/yourprofile", 
-  github: "https://github.com/yourusername",
-}
-```
+Install dependencies:
 
-#### About Section
-```typescript
-aboutMe: "A paragraph describing yourself, your background, interests, and what you're passionate about. This appears in the About section of your portfolio."
-```
-
-#### Skills
-```typescript
-skills: ["JavaScript", "React", "Node.js", "Python", "AWS", "Docker"]
-```
-
-#### Projects
-```typescript
-projects: [
-  {
-    name: "Project Name",
-    description: "Brief description of what the project does and its impact",
-    link: "https://github.com/yourusername/project",
-    skills: ["React", "Node.js", "AWS"], // Technologies used
-  }
-]
-```
-
-#### Experience
-```typescript
-experience: [
-  {
-    company: "Company Name",
-    title: "Your Job Title",
-    dateRange: "Jan 2022 - Present",
-    bullets: [
-      "Led development of microservices architecture serving 1M+ users",
-      "Reduced API response times by 40% through optimization",
-      "Mentored team of 5 junior developers",
-    ],
-  }
-]
-```
-
-#### Education
-```typescript
-education: [
-  {
-    school: "University Name",
-    degree: "Bachelor of Science in Computer Science",
-    dateRange: "2014 - 2018",
-    achievements: [
-      "Graduated Magna Cum Laude with 3.8 GPA",
-      "Dean's List all semesters",
-      "President of Computer Science Club"
-    ]
-  }
-]
-```
-
-### Icons
-
-The template uses [Tabler Icons](https://tabler.io/icons) for all icons. If you wish to add more icons and have it look consistent with what's already there, you can browse through their extensive icon library.
-
-## Project Structure
-
-```
-devportfolio/
-├── public/
-│   └── favicon.svg          # Site favicon
-├── src/
-│   ├── components/          # Astro components
-│   │   ├── About.astro      # About section
-│   │   ├── Education.astro  # Education section
-│   │   ├── Experience.astro # Work experience section
-│   │   ├── Footer.astro     # Site footer
-│   │   ├── Header.astro     # Navigation header
-│   │   ├── Hero.astro       # Hero/intro section
-│   │   └── Projects.astro   # Projects showcase
-│   ├── pages/
-│   │   └── index.astro      # Main page layout
-│   ├── styles/
-│   │   └── global.css       # Global styles
-│   └── config.ts            # Site configuration
-├── astro.config.mjs         # Astro configuration
-├── package.json             # Project dependencies
-├── tailwind.config.js       # Tailwind configuration
-└── tsconfig.json            # TypeScript configuration
-```
-
-## Local Development
-
-If you'd like to run it locally:
-
-```
-git clone https://github.com/RyanFitzgerald/devportfolio.git
-cd devportfolio
+```bash
 npm install
 ```
 
-After that, start up the Astro dev server with:
+Start the development server:
 
-```
+```bash
 npm run dev
 ```
 
-## Deployment
+Build for production:
 
-The template can be deployed to any static hosting service easily (and in most cases, completely free). Here are some options:
+```bash
+npm run build
+```
 
-- To deploy with Netlify, [click here](https://docs.astro.build/en/guides/deploy/netlify/).
-- To deploy with Vercel, [click here](https://docs.astro.build/en/guides/deploy/vercel/).
-- To deploy with GitHub Pages, [click here](https://docs.astro.build/en/guides/deploy/github/).
-- To deploy with Cloudflare Pages, [click here](https://docs.astro.build/en/guides/deploy/cloudflare/).
-- To deploy with Render, [click here](https://docs.astro.build/en/guides/deploy/render/).
+---
 
-Want to deploy somewhere else? Find more guides [here](https://docs.astro.build/en/guides/deploy/).
+## Acknowledgements
 
-## Changelog
+This portfolio is customized from the open-source [DevPortfolio](https://github.com/RyanFitzgerald/devportfolio) template by Ryan Fitzgerald, originally built with Astro and Tailwind CSS.
 
-To view the changelog, see CHANGELOG.md.
+---
 
-## License
-
-This project is fully and completely MIT. See LICENSE.md.
-
-## Questions?
-
-Feel free to reach out on [X (Twitter)](https://x.com/rfitzio) if you have any questions or need help.
+**Thanks for visiting my profile!**
